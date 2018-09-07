@@ -9,8 +9,8 @@
 ### FileSave(sFile)
 > Send a file saving status to Update content on compiler side.
 
-### LineChange(sFile, nLineStart, nLineEnd)
-> Update file part on compiler side.
+### LineChange(sFile, nLineNo)
+> Update local scope vars list
 
 ### GetRelScope(sFile, nLineNo, sExpression)
 > Used for autocompletion. Get vars list from starting expression. Example:"oMyClass." -> get vars list from oMyClass
