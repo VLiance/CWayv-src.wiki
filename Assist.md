@@ -4,7 +4,7 @@
 ## Assist Functions:
 
 ### FileSave(sFile)
-> Send a file saving status to Update is content on compiler side.
+> Send a file saving status to Update content on compiler side.
 
 ### LineChange(sFile, nLineStart, nLineEnd)
 > Update file part on compiler side.
