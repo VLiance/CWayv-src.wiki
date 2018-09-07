@@ -22,7 +22,7 @@
 > Get function list & infos from file(class)
 
 ### ExtractClassFunc(sFile)
-> Force recompile file(class)
+> Force recompile function content of a file(class)
 
 ### Compile()
 > Compile All
