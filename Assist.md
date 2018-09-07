@@ -11,3 +11,21 @@
 
 ### GetRelScope(sFile, nLineNo, sExpression)
 > Used for autocompletion. Get vars list from starting expression. Example:"oMyClass." -> get vars list from oMyClass
+
+### GetLibInfo()
+> Return libs list
+
+### GetClassInfo(sFile)
+> Get global vars list & infos from file(class)
+
+### GetFuncInfo(sFile)
+> Get function list & infos from file(class)
+
+### ExtractClassFunc(sFile)
+> Force recompile file(class)
+
+### Compile()
+> Compile All
+
+### Quit()
+> Quit Assist
