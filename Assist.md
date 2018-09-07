@@ -21,9 +21,6 @@
 ### GetFuncInfo(sFile)
 > Get function list & infos from file(class)
 
-### ExtractClassFunc(sFile)
-> Force recompile function content of a file(class)
-
 ### Compile()
 > Compile All
 
