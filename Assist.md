@@ -3,6 +3,9 @@
 
 ## Assist Functions:
 
+### Start(sArg)
+> Start new compilation project with arguments
+
 ### FileSave(sFile)
 > Send a file saving status to Update content on compiler side.
 
